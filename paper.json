@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 72406,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "554bde42b05684ded5fbb9085da2fa68a6867f22647f11c35ca38d41f9374776",
+      "sha256": "554bde42b05684ded5fbb9085da2fa68a6867f22647f11c35ca38d41f9374776"
+    },
+    "source": {
+      "bytes": 10900,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "dbd2b06c42fac0fa1a643011e47ff91c42252e265df88de9abb38364b6066b7b",
+      "sha256": "dbd2b06c42fac0fa1a643011e47ff91c42252e265df88de9abb38364b6066b7b"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "By pairing two random walks, we prove the conjecture of Brent, Ohtsuka, Osborn and Prodinger (Journal of Integer Sequences 19, Article 16.3.7, Section 3.3, p. 10, after Theorem 9) that for every nonnegative integer r, the normalized double binomial moment 2^(r-4n) W_{2r}(n) is a polynomial in n with integer coefficients. Its reduction modulo two is X(X-1)...(X-r+1), so the exponent r is optimal. For unequal even powers of the two factors of the difference of squares, we determine the exact denominator and the full reduction modulo two. The same polynomial description gives the minimal linear recurrence for each even moment sequence.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "c0eb937746671cf18f206d994a4277e8d3ba0e68",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/c0eb937746671cf18f206d994a4277e8d3ba0e68/D5/S3/ArithSums/BrentEvenMomentPolynomial.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 72406,
+      "sha256": "554bde42b05684ded5fbb9085da2fa68a6867f22647f11c35ca38d41f9374776",
+      "url": "/api/v1/collected-papers/brent-ohtsuka-osborn-prodinger-even-moment-integrality/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-16T21:06:44.687811326Z",
+    "record": "brent-ohtsuka-osborn-prodinger-even-moment-integrality",
+    "repository_name": "10.5281-zenodo.25246849-proof-of-the-even-binomial-moment-conjecture-of-brent-ohtsuka-osborn-and",
+    "source": {
+      "bytes": 10900,
+      "sha256": "dbd2b06c42fac0fa1a643011e47ff91c42252e265df88de9abb38364b6066b7b",
+      "url": "/api/v1/collected-papers/brent-ohtsuka-osborn-prodinger-even-moment-integrality/files/source?version=2"
+    },
+    "title": "Proof of the even binomial moment conjecture of Brent, Ohtsuka, Osborn and Prodinger",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-16T21:06:44.687811326Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "brent-ohtsuka-osborn-prodinger-even-moment-integrality"
+  }
+}

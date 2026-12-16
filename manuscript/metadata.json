@@ -1,0 +1,23 @@
+{
+  "id": "brent-ohtsuka-osborn-prodinger-even-moment-integrality",
+  "revision": 2,
+  "problem_ids": [
+    "brent-ohtsuka-osborn-prodinger-even-moment-integrality"
+  ],
+  "topic": "Ordinary integer coefficients of the normalized even double binomial moments in Section 3.3 of Some Binomial Sums Involving Absolute Values",
+  "title": "Proof of the even binomial moment conjecture of Brent, Ohtsuka, Osborn and Prodinger",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "By pairing two random walks, we prove the conjecture of Brent, Ohtsuka, Osborn and Prodinger (Journal of Integer Sequences 19, Article 16.3.7, Section 3.3, p. 10, after Theorem 9) that for every nonnegative integer r, the normalized double binomial moment 2^(r-4n) W_{2r}(n) is a polynomial in n with integer coefficients. Its reduction modulo two is X(X-1)...(X-r+1), so the exponent r is optimal. For unequal even powers of the two factors of the difference of squares, we determine the exact denominator and the full reduction modulo two. The same polynomial description gives the minimal linear recurrence for each even moment sequence.",
+  "summary": "For the binomial average of (i+j)^(2a)(i-j)^(2b), the exact coefficient denominator is 2^floor((a+b)/2). The normalized integer polynomial has reduction (X)_h when a+b=2h and X(X)_h when a+b=2h+1. Its coefficients are relatively prime when a,b>0. The sequence W_{2r}(n) has minimal recurrence (E-16)^(2r+1) and reduced generating-function denominator (1-16z)^(2r+1). The pinned Lean declaration proves diagonal existence; the mixed, sharpness, parity, gcd and recurrence statements have written proofs.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/c0eb937746671cf18f206d994a4277e8d3ba0e68/D5/S3/ArithSums/BrentEvenMomentPolynomial.lean"
+}

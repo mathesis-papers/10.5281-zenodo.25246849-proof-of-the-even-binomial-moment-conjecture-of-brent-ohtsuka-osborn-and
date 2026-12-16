@@ -1,0 +1,307 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{}
+\hypersetup{pdftitle={Proof of the even binomial moment conjecture of Brent, Ohtsuka, Osborn and Prodinger},pdfauthor={Haobo Ma and Wenlin Zhang},pdfsubject={Even double binomial moments, CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\E}{\mathbb E}
+\newcommand{\fall}[2]{(#1)_{\underline{#2}}}
+
+\title{Proof of the even binomial moment conjecture\\
+of Brent, Ohtsuka, Osborn and Prodinger}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small and ChronoAI Pte Ltd, Singapore}
+\date{15 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+By pairing two random walks, we prove the conjecture of Brent, Ohtsuka,
+Osborn and Prodinger \cite[\S3.3, p.~10, after Theorem~9]{boop} that
+for every nonnegative integer $r$, the normalized double binomial moment
+$2^{r-4n}W_{2r}(n)$ is a polynomial in $n$ with integer coefficients.
+Its reduction modulo two is $X(X-1)\cdots(X-r+1)$, so the exponent $r$
+is optimal. For unequal even powers of the two factors of the difference
+of squares, we determine the exact denominator and the full reduction
+modulo two. The same polynomial description gives the minimal linear
+recurrence for each even moment sequence.
+\end{abstract}
+
+\section{The coefficient conjecture}
+
+How large a power of two is needed to clear the coefficients of the
+binomial average of $(i^2-j^2)^{2r}$? Theorem~9 of \cite{boop} gives
+$2^{2r}$. We show that the least positive integer that works is $2^r$.
+Throughout, indices are nonnegative integers unless otherwise specified,
+$0^0=1$, and empty products equal one. Following \cite[eq.~(10)]{boop}, put
+\[
+ W_\beta(n)=\sum_{i,j=-n}^{n}
+ \binom{2n}{n+i}\binom{2n}{n+j}|i^2-j^2|^\beta .
+\]
+The binomial theorem gives total weight $2^{4n}$.
+
+The distinction between values and coefficients already appears at $r=2$.
+The example in \cite[p.~10]{boop} gives
+\[
+ 2^{2-4n}W_4(n)=n(2n-1)(18n^2-33n+17).
+\]
+This is even at every integer $n$, since modulo two the expression is
+$n(n+1)$. Yet the coefficient of $n$ is $-17$. Halving the polynomial
+preserves integral values but loses integral coefficients.
+
+Recall Tuenter's integer polynomials \cite[eqs.~(4)--(6)]{brent},
+\[
+ Q_k(n)=2^{k-2n}\sum_{i=-n}^{n}\binom{2n}{n+i}i^{2k}.
+\]
+Expanding $(i^2-j^2)^{2r}$ and summing separately gives the identity of \cite[Theorem~9]{boop},
+\begin{equation}\label{conv}
+ 2^{2r-4n}W_{2r}(n)=
+ \sum_{k=0}^{2r}(-1)^k\binom{2r}{k}Q_k(n)Q_{2r-k}(n).
+\end{equation}
+The conjecture concerns cancellation across this alternating sum.
+The paired-walk change to $i+j$ and $i-j$ already appears in the original
+preprint of Brent, Ohtsuka, Osborn and Prodinger
+\cite[\S6, Lemma~6.1 and Remark~6.2]{boop-v1}.
+We combine it with the moment partition expansion and extract the even
+offsets of $(2X)_{\underline m}$. This gives the sharp coefficient bound
+term by term. Krattenthaler and
+Schneider \cite[Theorems~15--18 and Remark~19]{ks} treat related
+absolute differences and discuss evaluation at fixed powers. Here the
+aim is a sharp coefficient bound uniform in the powers.
+
+\section{Mixed moments}
+
+For $a,b\geq 0$, define
+\[
+ M_{a,b}(n)=2^{-4n}\sum_{i,j=-n}^n\binom{2n}{n+i}\binom{2n}{n+j}
+                 (i+j)^{2a}(i-j)^{2b}.
+\]
+In particular $M_{r,r}(n)=2^{-4n}W_{2r}(n)$. Write
+$\fall{X}{k}=\prod_{j=0}^{k-1}(X-j)$ for the falling factorial.
+
+\begin{theorem}\label{main}
+Let $s=a+b$ and $h=\lfloor s/2\rfloor$. There is a unique
+$P_{a,b}\in\Z[X]$ with $P_{a,b}(n)=2^h M_{a,b}(n)$ for all $n\geq0$.
+It has degree $s$, with leading coefficient
+$2^h\prod_{j=1}^a(2j-1)\prod_{j=1}^b(2j-1)$. Its reduction is
+\[
+ P_{a,b}(X)\equiv
+ \begin{cases}
+ \fall{X}{h},&s=2h,\\
+ X\fall{X}{h},&s=2h+1
+ \end{cases}
+ \pmod{2}.
+\]
+The exact coefficient denominator of $M_{a,b}$ is $2^h$.
+\end{theorem}
+
+\begin{proof}
+For each $1\le t\le 2n$, choose two independent fair signs
+$\epsilon_t,\eta_t$, independently across steps. Put
+$I=\frac12\sum_t\epsilon_t$ and $J=\frac12\sum_t\eta_t$. The event
+$I=i$ requires exactly $n+i$ plus signs, and similarly for $J$.
+Consequently the joint probabilities are precisely the normalized weights
+in $M_{a,b}$. Now put
+\[
+ U_t=(\epsilon_t+\eta_t)/2,\qquad V_t=(\epsilon_t-\eta_t)/2 .
+\]
+At each step $(U_t,V_t)$ is uniform on $(1,0),(-1,0),(0,1),(0,-1)$.
+Since $I+J=\sum_t U_t$ and $I-J=\sum_t V_t$, we have
+\[
+ M_{a,b}(n)=\E\biggl[\Bigl(\sum_t U_t\Bigr)^{2a}
+                          \Bigl(\sum_t V_t\Bigr)^{2b}\biggr].
+\]
+
+Distinguish all $2a$ positions of type $U$ and $2b$ positions of type
+$V$. Each term in the expansion assigns a step to each position.
+Positions assigned the same step form a block. Independence across steps
+makes the expectation a product over blocks. A block containing both types
+gives zero since $U_tV_t=0$. A block of one type and size $k>0$ has
+expectation $(1+(-1)^k)/4$, hence contributes $1/2$ exactly when $k$
+is even and zero otherwise.
+
+Let $c_m$ count partitions of these positions into $m$ nonempty blocks,
+each of one type and of even size. Then $m\leq s$. For a fixed partition
+we assign distinct steps to its blocks in $\fall{2n}{m}$ ways. The blocks
+are distinguished by their positions, so each assignment is counted once.
+The product vanishes if $m>2n$. It follows that
+\begin{equation}\label{expansion}
+ M_{a,b}(n)=\sum_{m=0}^s c_m\,2^{-m}\fall{2n}{m}.
+\end{equation}
+The empty partition gives $M_{0,0}(n)=1$. At $n=0$ all terms with
+$m>0$ vanish, as required. This is a specialization of the general
+multivariate moment expansion \cite[Proposition~2.2, eq.~(9)]{dngs};
+the one-type partition counts occur in
+\href{https://oeis.org/A156289}{OEIS A156289}.
+
+The even offsets in $\fall{2X}{m}$ each supply a factor of two. Thus
+\[
+ K_m(X)=2^{-\lceil m/2\rceil}\fall{2X}{m}
+ =\fall{X}{\lceil m/2\rceil}
+   \prod_{j=0}^{\lfloor m/2\rfloor-1}(2X-2j-1)\ \in\Z[X].
+\]
+Multiplying \eqref{expansion} by $2^h$ therefore gives the polynomial
+\begin{equation}\label{polynomial}
+ P_{a,b}(X)=\sum_{m=0}^s c_m\,2^{h-\lfloor m/2\rfloor}K_m(X).
+\end{equation}
+Since $m\le s$, every exponent $h-\lfloor m/2\rfloor$ is nonnegative. Uniqueness follows since a nonzero
+polynomial over $\mathbb Q$ has only finitely many roots.
+
+Only pairings give $s$ blocks. Successively pairing the first remaining
+position of each type gives
+$c_s=\prod_{j=1}^a(2j-1)\prod_{j=1}^b(2j-1)$, which is odd.
+Thus only the $m=s$ term contributes to degree $s$, with leading
+coefficient $2^h c_s$. Modulo two, the odd-offset factors in $K_m$
+become one, leaving $\fall{X}{\lceil m/2\rceil}$. If $s=2h$, only $m=s$
+survives in \eqref{polynomial}. If $s=2h+1$, only $m=2h,2h+1$ can
+survive. For $m=s-1$ a partition consists of one block of size four and
+pairings of the remaining positions. Every pairing count is odd, so
+\[
+ c_{s-1}\equiv\binom{2a}{4}+\binom{2b}{4}
+ \equiv\binom a2+\binom b2\equiv h\pmod2.
+\]
+The middle congruence follows by comparing the coefficient of $t^4$ in
+$(1+t)^{2a}=(1+t^2)^a$ over $\mathbb F_2$, and similarly for $b$.
+For the last congruence, $ab$ is even and
+$\binom{s}{2}=\binom a2+\binom b2+ab\equiv h$.
+For $s=1$, the empty-block count $c_0$ is zero, giving the same formula.
+Consequently the reduction is
+$\fall{X}{h+1}+h\fall{X}{h}=X\fall{X}{h}$.
+In both cases $P_{a,b}$ has an odd coefficient.
+Any positive integer $D$ with $D P_{a,b}/2^h\in\Z[X]$ must therefore
+be divisible by $2^h$.
+\end{proof}
+
+Taking $a=b=r$ proves the conjecture. In particular,
+\[
+ P_{r,r}(X)\equiv\fall{X}{r}\pmod{2}.
+\]
+This coefficient congruence explains the even values at $r=2$ and extends
+them to every $r\geq 2$, since two consecutive integers include an even one.
+More generally, $P_{a,b}(n)$ is even for all integers $n$ when $a+b\geq4$.
+For $a+b=1,2,3$ its parity is the parity of $n$; $P_{0,0}=1$.
+
+\begin{corollary}\label{content}
+If $a,b>0$, the coefficients of $P_{a,b}$ have greatest common divisor one.
+For all $r\geq0$, the polynomial on the right of \eqref{conv} has coefficient
+gcd exactly $2^r$.
+\end{corollary}
+
+\begin{proof}
+At $n=1$ and $a,b>0$, exactly four pairs contribute. One coordinate
+is zero and the other is $\pm1$, so both even powers equal one and
+the binomial weight is two. Hence $M_{a,b}(1)=8/16$ and
+$P_{a,b}(1)=2^{h-1}$. The coefficient gcd divides this value and is odd
+by Theorem~\ref{main}, so it is one. Now \eqref{conv} is the polynomial
+$2^r P_{r,r}$, which gives the assertion for $r>0$. For $r=0$ it is $1$.
+\end{proof}
+
+\begin{corollary}\label{one}
+For $b\geq0$, the largest power of two dividing all coefficients of
+$Q_b(2X)$ is $2^{\lceil b/2\rceil}$.
+\end{corollary}
+
+\begin{proof}
+In $M_{0,b}$, the random variable $I-J$ is half the sum of $4n$
+independent fair signs, since negating the signs of $J$ preserves their
+law. Hence $M_{0,b}(n)=2^{-b}Q_b(2n)$, the even case of
+\cite[Theorem~1]{boop} at equal arguments. Therefore
+$Q_b(2X)=2^{\lceil b/2\rceil}P_{0,b}(X)$, and $P_{0,b}$ has an odd
+coefficient by Theorem~\ref{main}.
+\end{proof}
+
+\begin{corollary}\label{recurrence}
+Let $r\geq0$ and let $E$ be the forward shift on sequences. Then
+\[
+ (E-16)^{2r+1}W_{2r}=0,
+\]
+and no nonzero constant-coefficient linear recurrence over $\mathbb Q$
+of smaller order holds, even eventually. The ordinary generating function
+$\sum_{n\geq0}W_{2r}(n)z^n$ has reduced denominator
+$(1-16z)^{2r+1}$.
+\end{corollary}
+\begin{proof}
+Write $P=P_{r,r}$ and $\Delta P(X)=P(X+1)-P(X)$.
+Since $W_{2r}(n)=2^{-r}16^nP(n)$, applying $E-16$ replaces $P$ by
+$16\Delta P$. A polynomial of degree $2r$ has zero $(2r+1)$st
+difference and a nonzero $2r$th difference, proving the displayed
+recurrence. More generally, write any polynomial $R(T)$ as
+$(T-16)^kS(T)$ with $S(16)\ne0$. The operator $S(E)$ preserves the
+polynomial degree of $16^nP(n)$, multiplying its leading coefficient
+by $S(16)$. Applying $(E-16)^k$ then gives zero only if $k>2r$;
+a nonzero polynomial cannot vanish for all sufficiently large $n$.
+This proves minimality. Finally, expand $P(n)=\sum_{j=0}^{2r}d_j
+\fall{n}{j}$ over $\mathbb Q$. As a formal power series,
+\[
+ \sum_{n\geq0}\fall{n}{j}t^n=\frac{j!t^j}{(1-t)^{j+1}}.
+\]
+The term $j=2r$ has nonzero coefficient and the unique highest pole
+order; substituting $t=16z$ proves the denominator assertion.
+\end{proof}
+
+For $r=1,2,3$, Corollary~\ref{recurrence} gives the recurrences and
+reduced generating-function denominators recorded in
+\href{https://oeis.org/A268148}{OEIS A268148},
+\href{https://oeis.org/A268152}{A268152} and
+\href{https://oeis.org/A269877}{A269877}, respectively. The first two
+have formulas of Colin Barker dated 11 February 2016; the third entry
+was introduced by Vincenzo Librandi on 10 May 2016.
+The displayed polynomials in
+\cite[p.~10]{boop} give their numerators as
+$8z(1+48z)$, $8z(1+1024z+67840z^2+417792z^3)$ and
+$8z(1+15104z+7953024z^2+585181184z^3+8538456064z^4+19750453248z^5)$.
+The odd absolute moments and the triple sum in \cite[\S\S3.1--3.2, 4]{boop}
+involve different weights. The identities formerly conjectured in
+\cite[\S5]{boop} have the prior proofs cited there; they are separate
+from the coefficient conjecture in \S3.3.
+
+\paragraph{Formal scope.}
+The Lean theorem \href{https://github.com/the-omega-institute/trureturing/blob/c0eb937746671cf18f206d994a4277e8d3ba0e68/D5/S3/ArithSums/BrentEvenMomentPolynomial.lean#L468}{\texttt{BrentEvenMomentPolynomial.result}}
+proves that for each $r\geq0$ there exists $P\in\Z[X]$ such that
+$2^{4n}P(n)=2^rW_{2r}(n)$ for all $n\geq0$. The mixed exponents,
+degree, parity, optimality, coefficient gcds and recurrence statements
+have written proofs above.
+
+\begin{thebibliography}{9}
+\bibitem{boop} R.~P. Brent, H.~Ohtsuka, J.-A.~H. Osborn and H.~Prodinger,
+\href{https://cs.uwaterloo.ca/journals/JIS/VOL19/Brent/brent9.pdf}{Some binomial sums involving absolute values},
+\emph{J. Integer Seq.} \textbf{19} (2016), Art.~16.3.7.
+\href{https://arxiv.org/abs/1411.1477v2}{arXiv:1411.1477v2},
+\S3.3, p.~11, after Theorem~5.
+\bibitem{boop-v1} R.~P. Brent, H.~Ohtsuka, J.-A.~H. Osborn and H.~Prodinger,
+\emph{Some binomial sums involving absolute values},
+\href{https://arxiv.org/abs/1411.1477v1}{arXiv:1411.1477v1}
+(6 November 2014), \S6, pp.~10--11, Lemma~6.1 and Remark~6.2.
+\bibitem{brent} R.~P. Brent,
+\href{https://maths-people.anu.edu.au/~brent/pd/rpb259_JIS.pdf}{Generalizing Tuenter's binomial sums},
+\emph{J. Integer Seq.} \textbf{18} (2015), Art.~15.3.2.
+\href{https://arxiv.org/abs/1407.3533}{arXiv:1407.3533}.
+\bibitem{ks} C.~Krattenthaler and C.~Schneider,
+\href{https://doi.org/10.1007/978-3-030-44559-1_14}{Evaluation of binomial double sums involving absolute values},
+in \emph{Algorithmic Combinatorics} (2020), pp.~249--295.
+\href{https://arxiv.org/abs/1607.05314v3}{arXiv:1607.05314v3}.
+\bibitem{dngs} E.~Di Nardo, G.~Guarino and D.~Senato,
+\emph{A new algorithm for computing the multivariate Fa\`a di Bruno's formula},
+\href{https://arxiv.org/abs/1012.6008v1}{arXiv:1012.6008v1}
+(29 December 2010), Proposition~2.2, eq.~(9).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

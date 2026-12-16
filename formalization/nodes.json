@@ -1,0 +1,168 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:brent-ohtsuka-osborn-prodinger-even-moment-integrality:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "c0eb937746671cf18f206d994a4277e8d3ba0e68",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c0eb937746671cf18f206d994a4277e8d3ba0e68/D5/S3/ArithSums/BrentEvenMomentPolynomial.lean"
+      },
+      "lineage": "collected:brent-ohtsuka-osborn-prodinger-even-moment-integrality:s1",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\Z": "\\mathbb Z",
+        "\\fall": "(#1)_{\\underline{#2}}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "brent-ohtsuka-osborn-prodinger-even-moment-integrality",
+      "scope": "in_scope",
+      "statement": "Let $s=a+b$ and $h=\\lfloor s/2\\rfloor$. There is a unique\n$P_{a,b}\\in\\Z[X]$ with $P_{a,b}(n)=2^h M_{a,b}(n)$ for all $n\\geq0$.\nIt has degree $s$, with leading coefficient\n$2^h\\prod_{j=1}^a(2j-1)\\prod_{j=1}^b(2j-1)$. Its reduction is\n\\[\n P_{a,b}(X)\\equiv\n \\begin{cases}\n \\fall{X}{h},&s=2h,\\\\\n X\\fall{X}{h},&s=2h+1\n \\end{cases}\n \\pmod{2}.\n\\]\nThe exact coefficient denominator of $M_{a,b}$ is $2^h$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of the even binomial moment conjecture of Brent, Ohtsuka, Osborn and Prodinger",
+      "toolchain": null,
+      "version": 2,
+      "work": "brent-ohtsuka-osborn-prodinger-even-moment-integrality"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:brent-ohtsuka-osborn-prodinger-even-moment-integrality:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c0eb937746671cf18f206d994a4277e8d3ba0e68",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c0eb937746671cf18f206d994a4277e8d3ba0e68/D5/S3/ArithSums/BrentEvenMomentPolynomial.lean"
+      },
+      "lineage": "collected:brent-ohtsuka-osborn-prodinger-even-moment-integrality:s2",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\Z": "\\mathbb Z",
+        "\\fall": "(#1)_{\\underline{#2}}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "brent-ohtsuka-osborn-prodinger-even-moment-integrality",
+      "scope": "in_scope",
+      "statement": "If $a,b>0$, the coefficients of $P_{a,b}$ have greatest common divisor one.\nFor all $r\\geq0$, the polynomial on the right of \\eqref{conv} has coefficient\ngcd exactly $2^r$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of the even binomial moment conjecture of Brent, Ohtsuka, Osborn and Prodinger",
+      "toolchain": null,
+      "version": 2,
+      "work": "brent-ohtsuka-osborn-prodinger-even-moment-integrality"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:brent-ohtsuka-osborn-prodinger-even-moment-integrality:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c0eb937746671cf18f206d994a4277e8d3ba0e68",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c0eb937746671cf18f206d994a4277e8d3ba0e68/D5/S3/ArithSums/BrentEvenMomentPolynomial.lean"
+      },
+      "lineage": "collected:brent-ohtsuka-osborn-prodinger-even-moment-integrality:s3",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\Z": "\\mathbb Z",
+        "\\fall": "(#1)_{\\underline{#2}}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "brent-ohtsuka-osborn-prodinger-even-moment-integrality",
+      "scope": "in_scope",
+      "statement": "For $b\\geq0$, the largest power of two dividing all coefficients of\n$Q_b(2X)$ is $2^{\\lceil b/2\\rceil}$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of the even binomial moment conjecture of Brent, Ohtsuka, Osborn and Prodinger",
+      "toolchain": null,
+      "version": 2,
+      "work": "brent-ohtsuka-osborn-prodinger-even-moment-integrality"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:brent-ohtsuka-osborn-prodinger-even-moment-integrality:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c0eb937746671cf18f206d994a4277e8d3ba0e68",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c0eb937746671cf18f206d994a4277e8d3ba0e68/D5/S3/ArithSums/BrentEvenMomentPolynomial.lean"
+      },
+      "lineage": "collected:brent-ohtsuka-osborn-prodinger-even-moment-integrality:s4",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\Z": "\\mathbb Z",
+        "\\fall": "(#1)_{\\underline{#2}}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "brent-ohtsuka-osborn-prodinger-even-moment-integrality",
+      "scope": "in_scope",
+      "statement": "Let $r\\geq0$ and let $E$ be the forward shift on sequences. Then\n\\[\n (E-16)^{2r+1}W_{2r}=0,\n\\]\nand no nonzero constant-coefficient linear recurrence over $\\mathbb Q$\nof smaller order holds, even eventually. The ordinary generating function\n$\\sum_{n\\geq0}W_{2r}(n)z^n$ has reduced denominator\n$(1-16z)^{2r+1}$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of the even binomial moment conjecture of Brent, Ohtsuka, Osborn and Prodinger",
+      "toolchain": null,
+      "version": 2,
+      "work": "brent-ohtsuka-osborn-prodinger-even-moment-integrality"
+    }
+  ]
+}

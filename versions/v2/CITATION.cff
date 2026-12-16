@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Proof of the even binomial moment conjecture of Brent, Ohtsuka, Osborn and Prodinger"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-16"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/brent-ohtsuka-osborn-prodinger-even-moment-integrality?version=2"
+license: "CC-BY-4.0"
