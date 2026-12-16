@@ -5,13 +5,15 @@
 By pairing two random walks, we prove the conjecture of Brent, Ohtsuka, Osborn and Prodinger (Journal of Integer Sequences 19, Article 16.3.7, Section 3.3, p. 10, after Theorem 9) that for every nonnegative integer r, the normalized double binomial moment 2^(r-4n) W_{2r}(n) is a polynomial in n with integer coefficients. Its reduction modulo two is X(X-1)...(X-r+1), so the exponent r is optimal. For unequal even powers of the two factors of the difference of squares, we determine the exact denominator and the full reduction modulo two. The same polynomial description gives the minimal linear recurrence for each even moment sequence.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25246850](https://doi.org/10.5281/zenodo.25246850)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25246849](https://doi.org/10.5281/zenodo.25246849)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [brent-ohtsuka-osborn-prodinger-even-moment-integrality](https://mathesis-omega-research.apps.chrono-ai.fun/papers/brent-ohtsuka-osborn-prodinger-even-moment-integrality?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Proof of the even binomial moment conjecture of Brent, Ohtsuka, Osborn and Prodinger. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/brent-ohtsuka-osborn-prodinger-even-moment-integrality?version=2
+Haobo Ma, Wenlin Zhang (2026). Proof of the even binomial moment conjecture of Brent, Ohtsuka, Osborn and Prodinger. Mathesis, version 2. https://doi.org/10.5281/zenodo.25246850
 
 ## Statement progress
 
